@@ -15,6 +15,12 @@
 
 Sıfırdan yazıp çalışan bir şey çıkarmayı seviyorum: tarayıcı oyunu, webcam ile kontrol edilen bir uygulama, terminal araçları. Kodu yazarken neden böyle yazdığımı anlamaya çalışıyorum, bu yüzden her projenin README'sinde mantığını da anlatmaya özen gösteriyorum.
 
+## Kâğıt Tekne
+
+<img src="assets/kagit-tekne-kapak.jpg" alt="Yağmur altında sokak lambasının yansımasına yaklaşan kâğıt tekne" width="720" />
+
+[**Kısa filmi izle**](https://cdn.jsdelivr.net/gh/osmanmemisdev/osmanmemisdev@main/assets/kagit-tekne.mp4) · 25 sn
+
 ## Öne çıkan projeler
 
 ### Dolapta Ne Var?
