@@ -17,9 +17,10 @@ Sıfırdan yazıp çalışan bir şey çıkarmayı seviyorum: tarayıcı oyunu, 
 
 ## Kâğıt Tekne
 
-<img src="assets/kagit-tekne-kapak.jpg" alt="Yağmur altında sokak lambasının yansımasına yaklaşan kâğıt tekne" width="720" />
-
-[**Kısa filmi izle**](https://cdn.jsdelivr.net/gh/osmanmemisdev/osmanmemisdev@main/assets/kagit-tekne.mp4) · 25 sn
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/osmanmemisdev/osmanmemisdev/main/assets/kagit-tekne-kapak.jpg">
+  <img src="assets/kagit-tekne-profil.webp" alt="Yağmurlu sokaktan gün doğumunda açık denize süzülen kâğıt tekne" width="720">
+</picture>
 
 ## Öne çıkan projeler
 
