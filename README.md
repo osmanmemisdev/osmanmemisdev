@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-motion.gif" alt="Kod, el takibi ve platform oyununu bir araya getiren animasyon" width="972" />
+<img src="assets/profile-cinematic.webp" alt="Sinematik animasyon: yeşil sinyal terminalden el takibi noktalarına ve bir platform parkuruna uzanıyor" width="972" />
 
 # Osman Memiş
 
