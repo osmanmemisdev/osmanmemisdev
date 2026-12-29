@@ -15,6 +15,22 @@ Sıfırdan yazıp çalışan bir şey çıkarmayı seviyorum: tarayıcı oyunu, 
 
 ## 🚀 Öne Çıkan Projeler
 
+**📱 Dolapta Ne Var?**
+
+Dolaptaki yiyecekleri takip etmek, eldeki malzemelerle tarif bulmak ve haftalık yemek planı hazırlamak için geliştirdiğim çevrimdışı Android uygulaması.
+
+`React` `TypeScript` `Capacitor`
+
+→ [Android demo APK](https://github.com/osmanmemisdev/dolapta-ne-var/releases/latest) · [Kod](https://github.com/osmanmemisdev/dolapta-ne-var)
+
+**🤖 DevArena**
+
+@neslisan ile birlikte geliştirdiğimiz çoklu ajanlı kod inceleme prototipi. Mevcut kodu inceliyor, bulgulara göre düzeltme taslağı ve Python testleri üretiyor.
+
+`Python` `FastAPI` `SSE`
+
+→ [Kod](https://github.com/osmanmemisdev/DevArena)
+
 **✋ AI Hand Tracker PRO**
 Webcam üzerinden gerçek zamanlı el takibi: fare kontrolü, sunum yönetimi, havada çizim ve ses ayarı. Jest tanıma için kendi veri setimle eğittiğim model içeriyor.
 `Python` `OpenCV` `MediaPipe` `scikit-learn`
