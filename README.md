@@ -22,12 +22,7 @@ Sıfırdan yazıp çalışan bir şey çıkarmayı seviyorum: tarayıcı oyunu, 
   <img src="assets/sessiz-derleme.webp" alt="Gece terminalinden sisli bir vadiye geçişi gösteren Sessiz Derleme kısa filmi" width="720">
 </picture>
 
-## Kâğıt Tekne
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/osmanmemisdev/osmanmemisdev/main/assets/kagit-tekne-kapak.jpg">
-  <img src="assets/kagit-tekne-profil.webp" alt="Yağmurlu sokaktan gün doğumunda açık denize süzülen kâğıt tekne" width="720">
-</picture>
 
 ## Öne çıkan projeler
 
