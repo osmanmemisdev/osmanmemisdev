@@ -15,6 +15,13 @@
 
 Sıfırdan yazıp çalışan bir şey çıkarmayı seviyorum: tarayıcı oyunu, webcam ile kontrol edilen bir uygulama, terminal araçları. Kodu yazarken neden böyle yazdığımı anlamaya çalışıyorum, bu yüzden her projenin README'sinde mantığını da anlatmaya özen gösteriyorum.
 
+## Sessiz Derleme
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/osmanmemisdev/osmanmemisdev/main/assets/sessiz-derleme-kapak.jpg">
+  <img src="assets/sessiz-derleme.webp" alt="Gece terminalinden sisli bir vadiye geçişi gösteren Sessiz Derleme kısa filmi" width="720">
+</picture>
+
 ## Kâğıt Tekne
 
 <picture>
